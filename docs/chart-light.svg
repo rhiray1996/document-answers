@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 186" width="640" height="186" role="img" aria-label="Refusing, then checking, gives far more correct replies. Always answers: 43.4%, May refuse: 60.2%, Refuses and checks: 77.0%" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="0" y="22" font-size="19" font-weight="600" fill="#191919">Refusing, then checking, gives far more correct replies</text>
+<text x="0" y="46" font-size="15" fill="#59636e">Correct replies to 500 questions, half with no answer in the passage</text>
+<text x="256" y="86" text-anchor="end" font-size="16" fill="#191919">Always answers</text>
+<path d="M268 68H398.5a4 4 0 0 1 4 4V88a4 4 0 0 1 -4 4H268z" fill="#9aa4af"/>
+<text x="410.5" y="86" font-size="16" fill="#191919">43.4%</text>
+<text x="256" y="124" text-anchor="end" font-size="16" fill="#191919">May refuse</text>
+<path d="M268 106H450.6a4 4 0 0 1 4 4V126a4 4 0 0 1 -4 4H268z" fill="#9aa4af"/>
+<text x="462.6" y="124" font-size="16" fill="#191919">60.2%</text>
+<text x="256" y="162" text-anchor="end" font-size="16" font-weight="600" fill="#191919">Refuses and checks</text>
+<path d="M268 144H502.7a4 4 0 0 1 4 4V164a4 4 0 0 1 -4 4H268z" fill="#257de0"/>
+<text x="514.7" y="162" font-size="16" font-weight="600" fill="#191919">77.0%</text>
+<path d="M268 62V176" stroke="#d1d9e0"/>
+</svg>

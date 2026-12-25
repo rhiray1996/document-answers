@@ -1,24 +1,23 @@
 # Document answers
 
+[![tests](https://github.com/rhiray1996/document-answers/actions/workflows/tests.yml/badge.svg)](https://github.com/rhiray1996/document-answers/actions/workflows/tests.yml)
+
 Can a language model say "I don't know" when a document does not hold the answer? This project
 compares three ways of answering on 500 public questions, half of them with no answer.
 
-**Try it:** https://rushikeshhiray.com/projects/document-answers
+**[Try it in your browser](https://rushikeshhiray.com/projects/document-answers)**
 
-## Run it
+This is a personal project on public data. It uses no data or code from any employer.
 
-Install [Ollama](https://ollama.com) and get the model with `ollama pull qwen3:14b` (needs about
-12 GB of GPU memory). Then:
+## Main result
 
-```
-pip install -r requirements.txt
-python -m pytest -q                      # needs no model and no download
-python -m document_answers.tune 200      # step 1: compare choices on 10 tuning articles
-python -m document_answers.final         # step 2: final test on 25 other articles
-```
+Letting the model refuse, then checking each answer against the text, raised correct replies from
+43.4% to 77.0%. Answers the text did not support fell from 250 to 82.
 
-The first run downloads the SQuAD 2.0 development set and checks that it is the exact file these
-results came from. Model replies are saved in `cache/`, so a stopped run can continue.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/chart-dark.svg">
+  <img src="docs/chart-light.svg" width="640" alt="Bar chart. Correct replies to 500 questions: always answers 43.4%, may refuse 60.2%, refuses and checks 77.0%.">
+</picture>
 
 ## Results
 
@@ -39,6 +38,23 @@ For 95.2% of the questions that have an answer, the right passage was among the 
 2. **Answer.** The model gives a short answer, or says the passages do not hold one.
 3. **Check.** In a second call, the model decides if the passages directly support that answer.
 
+## Run it
+
+Tested with Python 3.14.
+
+Install [Ollama](https://ollama.com) and get the model with `ollama pull qwen3:14b` (needs about
+12 GB of GPU memory). Then:
+
+```
+pip install -r requirements.txt
+python -m pytest -q                      # needs no model and no download
+python -m document_answers.tune 200      # step 1: compare choices on 10 tuning articles
+python -m document_answers.final         # step 2: final test on 25 other articles
+```
+
+The first run downloads the SQuAD 2.0 development set and checks that it is the exact file these
+results came from. Model replies are saved in `cache/`, so a stopped run can continue.
+
 ## Limits
 
 - "No answer" refers to the question's own passage. Some answers marked "not supported" are true.
@@ -51,3 +67,5 @@ For 95.2% of the questions that have an answer, the right passage was among the 
 SQuAD 2.0: Rajpurkar, P., Jia, R. and Liang, P. (2018). Know What You Don't Know: Unanswerable
 Questions for SQuAD. https://rajpurkar.github.io/SQuAD-explorer/. License: CC BY-SA 4.0. The examples
 in `results/examples.json` come from it and carry the same license.
+
+The code is under the MIT License. The full data is not included and keeps its own license.
