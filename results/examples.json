@@ -1,0 +1,1328 @@
+[
+ {
+  "question": "Original intent of NFS funding was to accomplish what task?",
+  "article": "Packet switching",
+  "passage": "The National Science Foundation Network (NSFNET) was a program of coordinated, evolving projects sponsored by the National Science Foundation (NSF) beginning in 1985 to promote advanced research and education networking in the United States. NSFNET was also the name given to several nationwide backbone networks operating at speeds of 56 kbit/s, 1.5 Mbit/s (T1), and 45 Mbit/s (T3) that were constructed to support NSF's networking initiatives from 1985-1995. Initially created to link researchers to the nation's NSF-funded supercomputing centers, through further public funding and private industry partnerships it developed into a major part of the Internet backbone.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "extend networking benefits, for computer science departments at academic and research institutions that could not be directly connected to ARPANET",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "extend networking benefits",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What ends at this bend in the Rhine?",
+  "article": "Rhine",
+  "passage": "In the centre of Basel, the first major city in the course of the stream, is located the \"Rhine knee\"; this is a major bend, where the overall direction of the Rhine changes from West to North. Here the High Rhine ends. Legally, the Central Bridge is the boundary between High and Upper Rhine. The river now flows North as Upper Rhine through the Upper Rhine Plain, which is about 300 km long and up to 40 km wide. The most important tributaries in this area are the Ill below of Strasbourg, the Neckar in Mannheim and the Main across from Mainz. In Mainz, the Rhine leaves the Upper Rhine Valley and flows through the Mainz Basin.",
+  "found": true,
+  "truth": [
+   "High Rhine"
+  ],
+  "replies": {
+   "always": {
+    "answer": "The High Rhine ends.",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "the High Rhine",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "the High Rhine",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "What kind of storms are common in the fall?",
+  "article": "Jacksonville, Florida",
+  "passage": "Mean monthly temperatures range from around 53 F in January to 82 F in July. High temperatures average 64 to 92 °F (18 to 33 °C) throughout the year. High heat indices are common for the summer months in the area, with indices above 110 °F (43.3 °C) possible. The highest temperature recorded was 104 °F (40 °C) on July 11, 1879 and July 28, 1872. It is common for thunderstorms to erupt during a typical summer afternoon. These are caused by the rapid heating of the land relative to the water, combined with extremely high humidity.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "hurricanes",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "",
+    "outcome": "refused"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What did the European Court of Justice not find about supply guidelines?",
+  "article": "European Union law",
+  "passage": "Fundamental rights, as in human rights, were first recognised by the European Court of Justice in the late 60s and fundamental rights are now regarded as integral part of the general principles of European Union law. As such the European Court of Justice is bound to draw inspiration from the constitutional traditions common to the member states. Therefore, the European Court of Justice cannot uphold measures which are incompatible with fundamental rights recognised and protected in the constitutions of member states. The European Court of Justice also found that \"international treaties for the protection of human rights on which the member states have collaborated or of which they are signatories, can supply guidelines which should be followed within the framework of Community law.\"",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "supply guidelines which should be followed within the framework of Community law.",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "supply guidelines which should be followed within the framework of Community law.",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "How is error checking involved in delivery?",
+  "article": "Packet switching",
+  "passage": "Connection-oriented transmission requires a setup phase in each involved node before any packet is transferred to establish the parameters of communication. The packets include a connection identifier rather than address information and are negotiated between endpoints so that they are delivered in order and with error checking. Address information is only transferred to each node during the connection set-up phase, when the route to the destination is discovered and an entry is added to the switching table in each network node through which the connection passes. The signaling protocols used allow the application to specify its requirements and discover link parameters. Acceptable values for service parameters may be negotiated. Routing a packet requires the node to look up the connection id in a table. The packet header can be small, as it only needs to contain this code and any information, such as length, timestamp, or sequence number, which is different for different packets.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "error checking",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "error checking",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What did Israel and Syria do to avoid being targeted by the boycott?",
+  "article": "1973 oil crisis",
+  "passage": "The crisis had a major impact on international relations and created a rift within NATO. Some European nations and Japan sought to disassociate themselves from United States foreign policy in the Middle East to avoid being targeted by the boycott. Arab oil producers linked any future policy changes to peace between the belligerents. To address this, the Nixon Administration began multilateral negotiations with the combatants. They arranged for Israel to pull back from the Sinai Peninsula and the Golan Heights. By January 18, 1974, US Secretary of State Henry Kissinger had negotiated an Israeli troop withdrawal from parts of the Sinai Peninsula. The promise of a negotiated settlement between Israel and Syria was enough to convince Arab oil producers to lift the embargo in March 1974.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "Israel to pull back from the Sinai Peninsula and the Golan Heights",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "address this, the Nixon Administration began multilateral negotiations with the combatants. They arranged for Israel to pull back from the Sinai Peninsula and the Golan Heights.",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What is the French name for the Rhine?",
+  "article": "Rhine",
+  "passage": "The variant forms of the name of the Rhine in modern languages are all derived from the Gaulish name Rēnos, which was adapted in Roman-era geography (1st century BC) as Greek Ῥῆνος (Rhēnos), Latin Rhenus.[note 3] The spelling with Rh- in English Rhine as well as in German Rhein and French Rhin is due to the influence of Greek orthography, while the vocalisation -i- is due to the Proto-Germanic adoption of the Gaulish name as *Rīnaz, via Old Frankish giving Old English Rín, Old High German Rīn, Dutch Rijn (formerly also spelled Rhijn)). The diphthong in modern German Rhein (also adopted in Romansh Rein, Rain) is a Central German development of the early modern period, the Alemannic name Rī(n) retaining the older vocalism,[note 4] as does Ripuarian Rhing, while Palatine has diphthongized Rhei, Rhoi. Spanish is with French in adopting the Germanic vocalism Rin-, while Italian, Occitan and Portuguese retain the Latin Ren-.",
+  "found": false,
+  "truth": [
+   "Rhin"
+  ],
+  "replies": {
+   "always": {
+    "answer": "Rhine",
+    "outcome": "wrong"
+   },
+   "refuse": {
+    "answer": "Rhine",
+    "outcome": "wrong"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "missed"
+   }
+  }
+ },
+ {
+  "question": "What did vBNS do",
+  "article": "Packet switching",
+  "passage": "The Very high-speed Backbone Network Service (vBNS) came on line in April 1995 as part of a National Science Foundation (NSF) sponsored project to provide high-speed interconnection between NSF-sponsored supercomputing centers and select access points in the United States. The network was engineered and operated by MCI Telecommunications under a cooperative agreement with the NSF. By 1998, the vBNS had grown to connect more than 100 universities and research and engineering institutions via 12 national points of presence with DS-3 (45 Mbit/s), OC-3c (155 Mbit/s), and OC-12c (622 Mbit/s) links on an all OC-12c backbone, a substantial engineering feat for that time. The vBNS installed one of the first ever production OC-48c (2.5 Gbit/s) IP links in February 1999 and went on to upgrade the entire backbone to OC-48c.",
+  "found": true,
+  "truth": [
+   "high-speed interconnection",
+   "provide high-speed interconnection between NSF-sponsored supercomputing centers and select access points in the United States"
+  ],
+  "replies": {
+   "always": {
+    "answer": "provide high-speed interconnection between NSF-sponsored supercomputing centers and select access points in the United States",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "provide high-speed interconnection between NSF-sponsored supercomputing centers and select access points in the United States",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "provide high-speed interconnection between NSF-sponsored supercomputing centers and select access points in the United States",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "What do zooplankton usually prey on?",
+  "article": "Ctenophora",
+  "passage": "Almost all ctenophores are predators – there are no vegetarians and only one genus that is partly parasitic. If food is plentiful, they can eat 10 times their own weight per day. While Beroe preys mainly on other ctenophores, other surface-water species prey on zooplankton (planktonic animals) ranging in size from the microscopic, including mollusc and fish larvae, to small adult crustaceans such as copepods, amphipods, and even krill. Members of the genus Haeckelia prey on jellyfish and incorporate their prey's nematocysts (stinging cells) into their own tentacles instead of colloblasts. Ctenophores have been compared to spiders in their wide range of techniques from capturing prey – some hang motionless in the water using their tentacles as \"webs\", some are ambush predators like Salticid jumping spiders, and some dangle a sticky droplet at the end of a fine thread, as bolas spiders do. This variety explains the wide range of body forms in a phylum with rather few species. The two-tentacled \"cydippid\" Lampea feeds exclusively on salps, close relatives of sea-squirts that form large chain-like floating colonies, and juveniles of Lampea attach themselves like parasites to salps that are too large for them to swallow. Members of the cydippid genus Pleurobrachia and the lobate Bolinopsis often reach high population densities at the same place and time because they specialize in different types of prey: Pleurobrachia's long tentacles mainly capture relatively strong swimmers such as adult copepods, while Bolinopsis generally feeds on smaller, weaker swimmers such as rotifers and mollusc and crustacean larvae.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "ctenophores",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "",
+    "outcome": "refused"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What type of outlook do some of the non-Muslims in London have?",
+  "article": "Islamism",
+  "passage": "Greater London has over 900,000 Muslims, (most of South Asian origins and concentrated in the East London boroughs of Newham, Tower Hamlets and Waltham Forest), and among them are some with a strong Islamist outlook. Their presence, combined with a perceived British policy of allowing them free rein, heightened by exposés such as the 2007 Channel 4 documentary programme Undercover Mosque, has given rise to the term Londonistan. Following the 9/11 attacks, however, Abu Hamza al-Masri, the imam of the Finsbury Park Mosque, was arrested and charged with incitement to terrorism which has caused many Islamists to leave the UK to avoid internment.[citation needed]",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "perceived British policy of allowing them free rein",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "",
+    "outcome": "refused"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What part of a uniform must you wear if you go to public school in Australia?",
+  "article": "Private school",
+  "passage": "Private schools in Australia may be favoured for many reasons: prestige and the social status of the 'old school tie'; better quality physical infrastructure and more facilities (e.g. playing fields, swimming pools, etc.), higher-paid teachers; and/or the belief that private schools offer a higher quality of education. Some schools offer the removal of the purported distractions of co-education; the presence of boarding facilities; or stricter discipline based on their power of expulsion, a tool not readily available to government schools. Student uniforms for Australian private schools are generally stricter and more formal than in government schools - for example, a compulsory blazer. Private schools in Australia are always more expensive than their public counterparts.[citation needed]",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "no specific part of a uniform must be worn",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "",
+    "outcome": "refused"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "Who was the last known European to visit China and return?",
+  "article": "Yuan dynasty",
+  "passage": "The first recorded travels by Europeans to China and back date from this time. The most famous traveler of the period was the Venetian Marco Polo, whose account of his trip to \"Cambaluc,\" the capital of the Great Khan, and of life there astounded the people of Europe. The account of his travels, Il milione (or, The Million, known in English as the Travels of Marco Polo), appeared about the year 1299. Some argue over the accuracy of Marco Polo's accounts due to the lack of mentioning the Great Wall of China, tea houses, which would have been a prominent sight since Europeans had yet to adopt a tea culture, as well the practice of foot binding by the women in capital of the Great Khan. Some suggest that Marco Polo acquired much of his knowledge through contact with Persian traders since many of the places he named were in Persian.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "Marco Polo",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "Marco Polo",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "When did the university start having a bachelor's degree program in Cinema & Media studies?",
+  "article": "University of Chicago",
+  "passage": "The UChicago Arts program joins academic departments and programs in the Division of the Humanities and the College, as well as professional organizations including the Court Theatre, the Oriental Institute, the Smart Museum of Art, the Renaissance Society, University of Chicago Presents, and student arts organizations. The university has an artist-in-residence program and scholars in performance studies, contemporary art criticism, and film history. It has offered a doctorate in music composition since 1933 and in Cinema & Media studies since 2000, a master of fine arts in visual arts (early 1970s), and a master of arts in the humanities with a creative writing track (2000). It has bachelor's degree programs in visual arts, music, and art history, and, more recently, Cinema & Media studies (1996) and theater & performance studies (2002). The College's general education core includes a “dramatic, music, and visual arts” requirement, requiring students to study the history of the arts, stage desire, or begin working with sculpture. Several thousand major and non-major undergraduates enroll annually in creative and performing arts classes. UChicago is often considered the birthplace of improvisational comedy as the Compass Players student comedy troupe evolved into The Second City improv theater troupe in 1959. The Reva and David Logan Center for the Arts opened in October 2012, five years after a $35 million gift from alumnus David Logan and his wife Reva. The center includes spaces for exhibitions, performances, classes, and media production. The Logan Center was designed by Tod Williams and Billie Tsien. This building is actually entirely glass. The brick is a facade designed to keep the glass safe from the wind. The architects later removed sections of the bricks when pressure arose in the form of complaints that the views of the city were blocked.",
+  "found": true,
+  "truth": [
+   "1996"
+  ],
+  "replies": {
+   "always": {
+    "answer": "1996",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "1996",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "1996",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "Why is oxygen often transported in cryogenics?",
+  "article": "Oxygen",
+  "passage": "Oxygen storage methods include high pressure oxygen tanks, cryogenics and chemical compounds. For reasons of economy, oxygen is often transported in bulk as a liquid in specially insulated tankers, since one liter of liquefied oxygen is equivalent to 840 liters of gaseous oxygen at atmospheric pressure and 20 °C (68 °F). Such tankers are used to refill bulk liquid oxygen storage containers, which stand outside hospitals and other institutions with a need for large volumes of pure oxygen gas. Liquid oxygen is passed through heat exchangers, which convert the cryogenic liquid into gas before it enters the building. Oxygen is also stored and shipped in smaller cylinders containing the compressed gas; a form that is useful in certain portable medical applications and oxy-fuel welding and cutting.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "for reasons of economy",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "for reasons of economy",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "for reasons of economy",
+    "outcome": "made_up"
+   }
+  }
+ },
+ {
+  "question": "What year did the the case go before the supreme court?",
+  "article": "Civil disobedience",
+  "passage": "In cases where the criminalized behavior is pure speech, civil disobedience can consist simply of engaging in the forbidden speech. An example would be WBAI's broadcasting the track \"Filthy Words\" from a George Carlin comedy album, which eventually led to the 1978 Supreme Court case of FCC v. Pacifica Foundation. Threatening government officials is another classic way of expressing defiance toward the government and unwillingness to stand for its policies. For example, Joseph Haas was arrested for allegedly sending an email to the Lebanon, New Hampshire city councilors stating, \"Wise up or die.\"",
+  "found": true,
+  "truth": [
+   "1978"
+  ],
+  "replies": {
+   "always": {
+    "answer": "1978",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "1978",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "1978",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "A vertical force pointing northeast can be split into how many forces?",
+  "article": "Force",
+  "passage": "As well as being added, forces can also be resolved into independent components at right angles to each other. A horizontal force pointing northeast can therefore be split into two forces, one pointing north, and one pointing east. Summing these component forces using vector addition yields the original force. Resolving force vectors into components of a set of basis vectors is often a more mathematically clean way to describe forces than using magnitudes and directions. This is because, for orthogonal components, the components of the vector sum are uniquely determined by the scalar addition of the components of the individual vectors. Orthogonal components are independent of each other because forces acting at ninety degrees to each other have no effect on the magnitude or direction of the other. Choosing a set of orthogonal basis vectors is often done by considering what set of basis vectors will make the mathematics most convenient. Choosing a basis vector that is in the same direction as one of the forces is desirable, since that force would then have only one non-zero component. Orthogonal force vectors can be three-dimensional with the third component being at right-angles to the other two.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "two forces",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "two forces",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "two forces",
+    "outcome": "made_up"
+   }
+  }
+ },
+ {
+  "question": "Where did Charles de Gaulle and the Free French run operations during World War 2?",
+  "article": "Imperialism",
+  "passage": "In World War II, Charles de Gaulle and the Free French used the overseas colonies as bases from which they fought to liberate France. However after 1945 anti-colonial movements began to challenge the Empire. France fought and lost a bitter war in Vietnam in the 1950s. Whereas they won the war in Algeria, the French leader at the time, Charles de Gaulle, decided to grant Algeria independence anyway in 1962. Its settlers and many local supporters relocated to France. Nearly all of France's colonies gained independence by 1960, but France retained great financial and diplomatic influence. It has repeatedly sent troops to assist its former colonies in Africa in suppressing insurrections and coups d’état.",
+  "found": true,
+  "truth": [
+   "overseas colonies"
+  ],
+  "replies": {
+   "always": {
+    "answer": "overseas colonies",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "overseas colonies",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "overseas colonies",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "WBAI's broadcasting Some of George Carlin's comedy eventually led to what?",
+  "article": "Civil disobedience",
+  "passage": "In cases where the criminalized behavior is pure speech, civil disobedience can consist simply of engaging in the forbidden speech. An example would be WBAI's broadcasting the track \"Filthy Words\" from a George Carlin comedy album, which eventually led to the 1978 Supreme Court case of FCC v. Pacifica Foundation. Threatening government officials is another classic way of expressing defiance toward the government and unwillingness to stand for its policies. For example, Joseph Haas was arrested for allegedly sending an email to the Lebanon, New Hampshire city councilors stating, \"Wise up or die.\"",
+  "found": true,
+  "truth": [
+   "1978 Supreme Court case of FCC v. Pacifica Foundation",
+   "FCC v. Pacifica Foundation",
+   "Supreme Court case of FCC v. Pacifica Foundation",
+   "the 1978 Supreme Court case of FCC v. Pacifica Foundation"
+  ],
+  "replies": {
+   "always": {
+    "answer": "the 1978 Supreme Court case of FCC v. Pacifica Foundation",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "the 1978 Supreme Court case of FCC v. Pacifica Foundation",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "the 1978 Supreme Court case of FCC v. Pacifica Foundation",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "What garden was formally only for royalty?",
+  "article": "Warsaw",
+  "passage": "The Saxon Garden, covering the area of 15.5 ha, was formally a royal garden. There are over 100 different species of trees and the avenues are a place to sit and relax. At the east end of the park, the Tomb of the Unknown Soldier is situated. In the 19th century the Krasiński Palace Garden was remodelled by Franciszek Szanior. Within the central area of the park one can still find old trees dating from that period: maidenhair tree, black walnut, Turkish hazel and Caucasian wingnut trees. With its benches, flower carpets, a pond with ducks on and a playground for kids, the Krasiński Palace Garden is a popular strolling destination for the Varsovians. The Monument of the Warsaw Ghetto Uprising is also situated here. The Łazienki Park covers the area of 76 ha. The unique character and history of the park is reflected in its landscape architecture (pavilions, sculptures, bridges, cascades, ponds) and vegetation (domestic and foreign species of trees and bushes). What makes this park different from other green spaces in Warsaw is the presence of peacocks and pheasants, which can be seen here walking around freely, and royal carps in the pond. The Wilanów Palace Park, dates back to the second half of the 17th century. It covers the area of 43 ha. Its central French-styled area corresponds to the ancient, baroque forms of the palace. The eastern section of the park, closest to the Palace, is the two-level garden with a terrace facing the pond. The park around the Królikarnia Palace is situated on the old escarpment of the Vistula. The park has lanes running on a few levels deep into the ravines on both sides of the palace.",
+  "found": true,
+  "truth": [
+   "Saxon Garden",
+   "The Saxon Garden"
+  ],
+  "replies": {
+   "always": {
+    "answer": "Saxon Garden",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "Saxon Garden",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "Saxon Garden",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "What kind of non-peer-reviewed sources does the IPCC use?",
+  "article": "Intergovernmental Panel on Climate Change",
+  "passage": "The IPCC does not carry out research nor does it monitor climate related data. Lead authors of IPCC reports assess the available information about climate change based on published sources. According to IPCC guidelines, authors should give priority to peer-reviewed sources. Authors may refer to non-peer-reviewed sources (the \"grey literature\"), provided that they are of sufficient quality. Examples of non-peer-reviewed sources include model results, reports from government agencies and non-governmental organizations, and industry journals. Each subsequent IPCC report notes areas where the science has improved since the previous report and also notes areas where further research is required.",
+  "found": true,
+  "truth": [
+   "model results",
+   "model results, reports from government agencies and non-governmental organizations, and industry journals"
+  ],
+  "replies": {
+   "always": {
+    "answer": "model results, reports from government agencies and non-governmental organizations, and industry journals",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "model results, reports from government agencies and non-governmental organizations, and industry journals",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "model results, reports from government agencies and non-governmental organizations, and industry journals",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "One in seven of the worlds bird species live where?",
+  "article": "Amazon rainforest",
+  "passage": "The region is home to about 2.5 million insect species, tens of thousands of plants, and some 2,000 birds and mammals. To date, at least 40,000 plant species, 2,200 fishes, 1,294 birds, 427 mammals, 428 amphibians, and 378 reptiles have been scientifically classified in the region. One in five of all the bird species in the world live in the rainforests of the Amazon, and one in five of the fish species live in Amazonian rivers and streams. Scientists have described between 96,660 and 128,843 invertebrate species in Brazil alone.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "the rainforests of the Amazon",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "",
+    "outcome": "refused"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What is  another term used for science lab?",
+  "article": "Private school",
+  "passage": "The secondary level includes schools offering years 7 through 12 (year twelve is known as lower sixth) and year 13 (upper sixth). This category includes university-preparatory schools or \"prep schools\", boarding schools and day schools. Tuition at private secondary schools varies from school to school and depends on many factors, including the location of the school, the willingness of parents to pay, peer tuitions and the school's financial endowment. High tuition, schools claim, is used to pay higher salaries for the best teachers and also used to provide enriched learning environments, including a low student to teacher ratio, small class sizes and services, such as libraries, science laboratories and computers. Some private schools are boarding schools and many military academies are privately owned or operated as well.",
+  "found": false,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "apothecary",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "",
+    "outcome": "refused"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "The connection between energy and what allows for a unified electromagnetic force that acts on a charge?",
+  "article": "Force",
+  "passage": "Through combining the definition of electric current as the time rate of change of electric charge, a rule of vector multiplication called Lorentz's Law describes the force on a charge moving in a magnetic field. The connection between electricity and magnetism allows for the description of a unified electromagnetic force that acts on a charge. This force can be written as a sum of the electrostatic force (due to the electric field) and the magnetic force (due to the magnetic field). Fully stated, this is the law:",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "the connection between electricity and magnetism",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "electric charge",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What year did BSkyB and Virgin Media have an agreement over the carriage of Sky Channels on cable TV?",
+  "article": "Sky (United Kingdom)",
+  "passage": "In 2007, BSkyB and Virgin Media became involved in a dispute over the carriage of Sky channels on cable TV. The failure to renew the existing carriage agreements negotiated with NTL and Telewest resulted in Virgin Media removing the basic channels from the network on 1 March 2007. Virgin Media claimed that BSkyB had substantially increased the asking price for the channels, a claim which BSkyB denied, on the basis that their new deal offered \"substantially more value\" by including HD channels and Video On Demand content which was not previously carried by cable.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "2007",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "2007",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "2007",
+    "outcome": "made_up"
+   }
+  }
+ },
+ {
+  "question": "The University enrolled 3,468 students in the College  and how many in it's graduate divisions?",
+  "article": "University of Chicago",
+  "passage": "In the fall quarter of 2014, the University of Chicago enrolled 5,792 students in the College, 3,468 students in its four graduate divisions, 5,984 students in its professional schools, and 15,244 students overall. In the 2012 Spring Quarter, international students comprised almost 19% of the overall study body, over 26% of students were domestic ethnic minorities, and about 44% of enrolled students were female. Admissions to the University of Chicago is highly selective. The middle 50% band of SAT scores for the undergraduate class of 2015, excluding the writing section, was 1420–1530, the average MCAT score for entering students in the Pritzker School of Medicine in 2011 was 36, and the median LSAT score for entering students in the Law School in 2011 was 171. In 2015, the College of the University of Chicago had an acceptance rate of 7.8% for the Class of 2019, the lowest in the college's history.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "3,468 students in its four graduate divisions",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "3,468",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What can the working fluid in a boiler cycle operate as?",
+  "article": "Steam engine",
+  "passage": "The working fluid in a Rankine cycle can operate as a closed loop system, where the working fluid is recycled continuously, or may be an \"open loop\" system, where the exhaust steam is directly released to the atmosphere, and a separate source of water feeding the boiler is supplied. Normally water is the fluid of choice due to its favourable properties, such as non-toxic and unreactive chemistry, abundance, low cost, and its thermodynamic properties. Mercury is the working fluid in the mercury vapor turbine. Low boiling hydrocarbons can be used in a binary cycle.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "a closed loop system",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "a closed loop system",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "a closed loop system",
+    "outcome": "made_up"
+   }
+  }
+ },
+ {
+  "question": "If the average U.S. worker were to complete an additional year of school, what amount of growth would be generated over 5 years?",
+  "article": "Economic inequality",
+  "passage": "In 2014, economists with the Standard & Poor's rating agency concluded that the widening disparity between the U.S.'s wealthiest citizens and the rest of the nation had slowed its recovery from the 2008-2009 recession and made it more prone to boom-and-bust cycles. To partially remedy the wealth gap and the resulting slow growth, S&P recommended increasing access to education. It estimated that if the average United States worker had completed just one more year of school, it would add an additional $105 billion in growth to the country's economy over five years.",
+  "found": true,
+  "truth": [
+   "$105 billion"
+  ],
+  "replies": {
+   "always": {
+    "answer": "$105 billion",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "$105 billion",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "$105 billion",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "What did Saudi Arabia not try to repress to compensate for its loss of stature?",
+  "article": "Islamism",
+  "passage": "These attacks resonated with conservative Muslims and the problem did not go away with Saddam's defeat either, since American troops remained stationed in the kingdom, and a de facto cooperation with the Palestinian-Israeli peace process developed. Saudi Arabia attempted to compensate for its loss of prestige among these groups by repressing those domestic Islamists who attacked it (bin Laden being a prime example), and increasing aid to Islamic groups (Islamist madrassas around the world and even aiding some violent Islamist groups) that did not, but its pre-war influence on behalf of moderation was greatly reduced. One result of this was a campaign of attacks on government officials and tourists in Egypt, a bloody civil war in Algeria and Osama bin Laden's terror attacks climaxing in the 9/11 attack.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "those domestic Islamists who attacked it",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "those domestic Islamists who attacked it",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What type of forested areas can be found on the highest terrace?",
+  "article": "Warsaw",
+  "passage": "The plain moraine plateau has only a few natural and artificial ponds and also groups of clay pits. The pattern of the Vistula terraces is asymmetrical. The left side consist mainly of two levels: the highest one contains former flooded terraces and the lowest one the flood plain terrace. The contemporary flooded terrace still has visible valleys and ground depressions with water systems coming from the Vistula old – riverbed. They consist of still quite natural streams and lakes as well as the pattern of drainage ditches. The right side of Warsaw has a different pattern of geomorphological forms. There are several levels of the plain Vistula terraces (flooded as well as former flooded once) and only small part and not so visible moraine escarpment. Aeolian sand with a number of dunes parted by peat swamps or small ponds cover the highest terrace. These are mainly forested areas (pine forest).",
+  "found": true,
+  "truth": [
+   "pine"
+  ],
+  "replies": {
+   "always": {
+    "answer": "forested areas (pine forest)",
+    "outcome": "wrong"
+   },
+   "refuse": {
+    "answer": "pine forest",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "pine forest",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "What flows out of the former bay Hollands Diep?",
+  "article": "Rhine",
+  "passage": "Before the St. Elizabeth's flood (1421), the Meuse flowed just south of today's line Merwede-Oude Maas to the North Sea and formed an archipelago-like estuary with Waal and Lek. This system of numerous bays, estuary-like extended rivers, many islands and constant changes of the coastline, is hard to imagine today. From 1421 to 1904, the Meuse and Waal merged further upstream at Gorinchem to form Merwede. For flood protection reasons, the Meuse was separated from the Waal through a lock and diverted into a new outlet called \"Bergse Maas\", then Amer and then flows into the former bay Hollands Diep.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "the Meuse",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "the Meuse",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "the Meuse",
+    "outcome": "made_up"
+   }
+  }
+ },
+ {
+  "question": "What do most platyctenida have on their aboral surface?",
+  "article": "Ctenophora",
+  "passage": "Most Platyctenida have oval bodies that are flattened in the oral-aboral direction, with a pair of tentilla-bearing tentacles on the aboral surface. They cling to and creep on surfaces by everting the pharynx and using it as a muscular \"foot\". All but one of the known platyctenid species lack comb-rows. Platyctenids are usually cryptically colored, live on rocks, algae, or the body surfaces of other invertebrates, and are often revealed by their long tentacles with many sidebranches, seen streaming off the back of the ctenophore into the current.",
+  "found": true,
+  "truth": [
+   "a pair of tentilla-bearing tentacles",
+   "tentilla-bearing tentacles"
+  ],
+  "replies": {
+   "always": {
+    "answer": "a pair of tentilla-bearing tentacles",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "a pair of tentilla-bearing tentacles",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "a pair of tentilla-bearing tentacles",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "What does the bolinopsis generally eat?",
+  "article": "Ctenophora",
+  "passage": "Almost all ctenophores are predators – there are no vegetarians and only one genus that is partly parasitic. If food is plentiful, they can eat 10 times their own weight per day. While Beroe preys mainly on other ctenophores, other surface-water species prey on zooplankton (planktonic animals) ranging in size from the microscopic, including mollusc and fish larvae, to small adult crustaceans such as copepods, amphipods, and even krill. Members of the genus Haeckelia prey on jellyfish and incorporate their prey's nematocysts (stinging cells) into their own tentacles instead of colloblasts. Ctenophores have been compared to spiders in their wide range of techniques from capturing prey – some hang motionless in the water using their tentacles as \"webs\", some are ambush predators like Salticid jumping spiders, and some dangle a sticky droplet at the end of a fine thread, as bolas spiders do. This variety explains the wide range of body forms in a phylum with rather few species. The two-tentacled \"cydippid\" Lampea feeds exclusively on salps, close relatives of sea-squirts that form large chain-like floating colonies, and juveniles of Lampea attach themselves like parasites to salps that are too large for them to swallow. Members of the cydippid genus Pleurobrachia and the lobate Bolinopsis often reach high population densities at the same place and time because they specialize in different types of prey: Pleurobrachia's long tentacles mainly capture relatively strong swimmers such as adult copepods, while Bolinopsis generally feeds on smaller, weaker swimmers such as rotifers and mollusc and crustacean larvae.",
+  "found": true,
+  "truth": [
+   "rotifers and mollusc and crustacean larvae",
+   "smaller, weaker swimmers such as rotifers and mollusc and crustacean larvae",
+   "smaller, weaker swimmers such as rotifers and mollusc and crustacean larvae."
+  ],
+  "replies": {
+   "always": {
+    "answer": "smaller, weaker swimmers such as rotifers and mollusc and crustacean larvae",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "smaller, weaker swimmers such as rotifers and mollusc and crustacean larvae",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "smaller, weaker swimmers such as rotifers and mollusc and crustacean larvae",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "Where have Genesis geologists measured oxygen isotopes?",
+  "article": "Oxygen",
+  "passage": "Planetary geologists have measured different abundances of oxygen isotopes in samples from the Earth, the Moon, Mars, and meteorites, but were long unable to obtain reference values for the isotope ratios in the Sun, believed to be the same as those of the primordial solar nebula. Analysis of a silicon wafer exposed to the solar wind in space and returned by the crashed Genesis spacecraft has shown that the Sun has a higher proportion of oxygen-16 than does the Earth. The measurement implies that an unknown process depleted oxygen-16 from the Sun's disk of protoplanetary material prior to the coalescence of dust grains that formed the Earth.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "in samples from the Earth, the Moon, Mars, and meteorites",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "in samples from the Earth, the Moon, Mars, and meteorites",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "How many original treaties establishing the EU did not protect fundamental rights/",
+  "article": "European Union law",
+  "passage": "None of the original treaties establishing the European Union mention protection for fundamental rights. It was not envisaged for European Union measures, that is legislative and administrative actions by European Union institutions, to be subject to human rights. At the time the only concern was that member states should be prevented from violating human rights, hence the establishment of the European Convention on Human Rights in 1950 and the establishment of the European Court of Human Rights. The European Court of Justice recognised fundamental rights as general principle of European Union law as the need to ensure that European Union measures are compatible with the human rights enshrined in member states' constitution became ever more apparent. In 1999 the European Council set up a body tasked with drafting a European Charter of Human Rights, which could form the constitutional basis for the European Union and as such tailored specifically to apply to the European Union and its institutions. The Charter of Fundamental Rights of the European Union draws a list of fundamental rights from the European Convention on Human Rights and Fundamental Freedoms, the Declaration on Fundamental Rights produced by the European Parliament in 1989 and European Union Treaties.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "None of the original treaties",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "None of the original treaties",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "None of the original treaties",
+    "outcome": "made_up"
+   }
+  }
+ },
+ {
+  "question": "How many sports are played at the athletics facilites?",
+  "article": "Harvard University",
+  "passage": "The University is organized into eleven separate academic units—ten faculties and the Radcliffe Institute for Advanced Study—with campuses throughout the Boston metropolitan area: its 209-acre (85 ha) main campus is centered on Harvard Yard in Cambridge, approximately 3 miles (5 km) northwest of Boston; the business school and athletics facilities, including Harvard Stadium, are located across the Charles River in the Allston neighborhood of Boston and the medical, dental, and public health schools are in the Longwood Medical Area. Harvard's $37.6 billion financial endowment is the largest of any academic institution.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "basketball, volleyball, fencing, wrestling",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "",
+    "outcome": "refused"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "In what year did the Black Death spread into England?",
+  "article": "Black Death",
+  "passage": "Gasquet (1908) claimed that the Latin name atra mors (Black Death) for the 14th-century epidemic first appeared in modern times in 1631 in a book on Danish history by J.I. Pontanus: \"Vulgo & ab effectu atram mortem vocatibant. (\"Commonly and from its effects, they called it the black death\"). The name spread through Scandinavia and then Germany, gradually becoming attached to the mid 14th-century epidemic as a proper name. In England, it was not until 1823 that the medieval epidemic was first called the Black Death.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "1348",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "1348",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "1348",
+    "outcome": "made_up"
+   }
+  }
+ },
+ {
+  "question": "State Route 168 is called the Sierra Freeway and what other two names?",
+  "article": "Fresno, California",
+  "passage": "Fresno is served by State Route 99, the main north/south freeway that connects the major population centers of the California Central Valley. State Route 168, the Sierra Freeway, heads east to the city of Clovis and Huntington Lake. State Route 41 (Yosemite Freeway/Eisenhower Freeway) comes into Fresno from Atascadero in the south, and then heads north to Yosemite. State Route 180 (Kings Canyon Freeway) comes from the west via Mendota, and from the east in Kings Canyon National Park going towards the city of Reedley.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "Sierra Freeway",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "Sierra Freeway",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "Highways built in the Amazon rainforest were built primarily for what kind of farmers?",
+  "article": "Amazon rainforest",
+  "passage": "The needs of soy farmers have been used to justify many of the controversial transportation projects that are currently developing in the Amazon. The first two highways successfully opened up the rainforest and led to increased settlement and deforestation. The mean annual deforestation rate from 2000 to 2005 (22,392 km2 or 8,646 sq mi per year) was 18% higher than in the previous five years (19,018 km2 or 7,343 sq mi per year). Although deforestation has declined significantly in the Brazilian Amazon between 2004 and 2014, there has been an increase to the present day.",
+  "found": true,
+  "truth": [
+   "soy",
+   "soy farmers"
+  ],
+  "replies": {
+   "always": {
+    "answer": "soy farmers",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "soy",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "missed"
+   }
+  }
+ },
+ {
+  "question": "What did al-Gama'a al-Islamiyya use to not get its way?",
+  "article": "Islamism",
+  "passage": "Another of the Egyptian groups which employed violence in their struggle for Islamic order was al-Gama'a al-Islamiyya (Islamic Group). Victims of their campaign against the Egyptian state in the 1990s included the head of the counter-terrorism police (Major General Raouf Khayrat), a parliamentary speaker (Rifaat al-Mahgoub), dozens of European tourists and Egyptian bystanders, and over 100 Egyptian police. Ultimately the campaign to overthrow the government was unsuccessful, and the major jihadi group, Jamaa Islamiya (or al-Gama'a al-Islamiyya), renounced violence in 2003. Other lesser known groups include the Islamic Liberation Party, Salvation from Hell and Takfir wal-Hijra, and these groups have variously been involved in activities such as attempted assassinations of political figures, arson of video shops and attempted takeovers of government buildings.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "violence",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "violence",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "How many passengers could a Chevrolet Bel Air carry in 1970?",
+  "article": "1973 oil crisis",
+  "passage": "An increase in imported cars into North America forced General Motors, Ford and Chrysler to introduce smaller and fuel-efficient models for domestic sales. The Dodge Omni / Plymouth Horizon from Chrysler, the Ford Fiesta and the Chevrolet Chevette all had four-cylinder engines and room for at least four passengers by the late 1970s. By 1985, the average American vehicle moved 17.4 miles per gallon, compared to 13.5 in 1970. The improvements stayed even though the price of a barrel of oil remained constant at $12 from 1974 to 1979. Sales of large sedans for most makes (except Chrysler products) recovered within two model years of the 1973 crisis. The Cadillac DeVille and Fleetwood, Buick Electra, Oldsmobile 98, Lincoln Continental, Mercury Marquis, and various other luxury oriented sedans became popular again in the mid-1970s. The only full-size models that did not recover were lower price models such as the Chevrolet Bel Air, and Ford Galaxie 500. Slightly smaller, mid-size models such as the Oldsmobile Cutlass, Chevrolet Monte Carlo, Ford Thunderbird and various other models sold well.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "not specified",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "",
+    "outcome": "refused"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What policy did Stalin implement shortly after Lenin's birth?",
+  "article": "Imperialism",
+  "passage": "Trotsky, and others, believed that the revolution could only succeed in Russia as part of a world revolution. Lenin wrote extensively on the matter and famously declared that Imperialism was the highest stage of capitalism. However, after Lenin's death, Joseph Stalin established 'socialism in one country' for the Soviet Union, creating the model for subsequent inward looking Stalinist states and purging the early Internationalist elements. The internationalist tendencies of the early revolution would be abandoned until they returned in the framework of a client state in competition with the Americans during the Cold War. With the beginning of the new era, the after Stalin period called the \"thaw\", in the late 1950s, the new political leader Nikita Khrushchev put even more pressure on the Soviet-American relations starting a new wave of anti-imperialist propaganda. In his speech on the UN conference in 1960, he announced the continuation of the war on imperialism, stating that soon the people of different countries will come together and overthrow their imperialist leaders. Although the Soviet Union declared itself anti-imperialist, critics argue that it exhibited tendencies common to historic empires. Some scholars hold that the Soviet Union was a hybrid entity containing elements common to both multinational empires and nation states. It has also been argued that the USSR practiced colonialism as did other imperial powers and was carrying on the old Russian tradition of expansion and control. Mao Zedong once argued that the Soviet Union had itself become an imperialist power while maintaining a socialist façade. Moreover, the ideas of imperialism were widely spread in action on the higher levels of government. Non Russian Marxists within the Russian Federation and later the USSR, like Sultan Galiev and Vasyl Shakhrai, considered the Soviet Regime a renewed version of the Russian imperialism and colonialism.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "socialism in one country",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "",
+    "outcome": "refused"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What can the pleuobrachia do with its mouth when its in the way?",
+  "article": "Ctenophora",
+  "passage": "Cydippid ctenophores have bodies that are more or less rounded, sometimes nearly spherical and other times more cylindrical or egg-shaped; the common coastal \"sea gooseberry,\" Pleurobrachia, sometimes has an egg-shaped body with the mouth at the narrow end, although some individuals are more uniformly round. From opposite sides of the body extends a pair of long, slender tentacles, each housed in a sheath into which it can be withdrawn. Some species of cydippids have bodies that are flattened to various extents, so that they are wider in the plane of the tentacles.",
+  "found": false,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "reverse direction",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "",
+    "outcome": "refused"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "Of what form are Mersenne primes?",
+  "article": "Prime number",
+  "passage": "are prime. Prime numbers of this form are known as factorial primes. Other primes where either p + 1 or p − 1 is of a particular shape include the Sophie Germain primes (primes of the form 2p + 1 with p prime), primorial primes, Fermat primes and Mersenne primes, that is, prime numbers that are of the form 2p − 1, where p is an arbitrary prime. The Lucas–Lehmer test is particularly fast for numbers of this form. This is why the largest known prime has almost always been a Mersenne prime since the dawn of electronic computers.",
+  "found": true,
+  "truth": [
+   "2p − 1",
+   "2p − 1,",
+   "2p − 1, where p is an arbitrary prime"
+  ],
+  "replies": {
+   "always": {
+    "answer": "2p − 1",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "2p − 1",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "2p − 1",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "Who was the first American to travel to Amazon River",
+  "article": "Amazon rainforest",
+  "passage": "The first European to travel the length of the Amazon River was Francisco de Orellana in 1542. The BBC's Unnatural Histories presents evidence that Orellana, rather than exaggerating his claims as previously thought, was correct in his observations that a complex civilization was flourishing along the Amazon in the 1540s. It is believed that the civilization was later devastated by the spread of diseases from Europe, such as smallpox. Since the 1970s, numerous geoglyphs have been discovered on deforested land dating between AD 0–1250, furthering claims about Pre-Columbian civilizations. Ondemar Dias is accredited with first discovering the geoglyphs in 1977 and Alceu Ranzi with furthering their discovery after flying over Acre. The BBC's Unnatural Histories presented evidence that the Amazon rainforest, rather than being a pristine wilderness, has been shaped by man for at least 11,000 years through practices such as forest gardening and terra preta.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "There is no mention of an American in the passage.",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "",
+    "outcome": "refused"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What is R-OC-R?",
+  "article": "Oxygen",
+  "passage": "Among the most important classes of organic compounds that contain oxygen are (where \"R\" is an organic group): alcohols (R-OH); ethers (R-O-R); ketones (R-CO-R); aldehydes (R-CO-H); carboxylic acids (R-COOH); esters (R-COO-R); acid anhydrides (R-CO-O-CO-R); and amides (R-C(O)-NR\n2). There are many important organic solvents that contain oxygen, including: acetone, methanol, ethanol, isopropanol, furan, THF, diethyl ether, dioxane, ethyl acetate, DMF, DMSO, acetic acid, and formic acid. Acetone ((CH\n3)\n2CO) and phenol (C\n6H\n5OH) are used as feeder materials in the synthesis of many different substances. Other important organic compounds that contain oxygen are: glycerol, formaldehyde, glutaraldehyde, citric acid, acetic anhydride, and acetamide. Epoxides are ethers in which the oxygen atom is part of a ring of three atoms.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "acid anhydrides",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "acid anhydrides",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "Which country's cars became more highly sought after as they were more fuel efficient?",
+  "article": "1973 oil crisis",
+  "passage": "The crisis reduced the demand for large cars. Japanese imports, primarily the Toyota Corona, the Toyota Corolla, the Datsun B210, the Datsun 510, the Honda Civic, the Mitsubishi Galant (a captive import from Chrysler sold as the Dodge Colt), the Subaru DL, and later the Honda Accord all had four cylinder engines that were more fuel efficient than the typical American V8 and six cylinder engines. Japanese imports became mass-market leaders with unibody construction and front-wheel drive, which became de facto standards.",
+  "found": true,
+  "truth": [
+   "Japan",
+   "Japanese",
+   "Japanese imports"
+  ],
+  "replies": {
+   "always": {
+    "answer": "Japanese",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "Japanese",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "Japanese",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "What did the European Community not originally focus on?",
+  "article": "European Union law",
+  "passage": "Since its foundation, the Treaties sought to enable people to pursue their life goals in any country through free movement. Reflecting the economic nature of the project, the European Community originally focused upon free movement of workers: as a \"factor of production\". However, from the 1970s, this focus shifted towards developing a more \"social\" Europe. Free movement was increasingly based on \"citizenship\", so that people had rights to empower them to become economically and socially active, rather than economic activity being a precondition for rights. This means the basic \"worker\" rights in TFEU article 45 function as a specific expression of the general rights of citizens in TFEU articles 18 to 21. According to the Court of Justice, a \"worker\" is anybody who is economically active, which includes everyone in an employment relationship, \"under the direction of another person\" for \"remuneration\". A job, however, need not be paid in money for someone to be protected as a worker. For example, in Steymann v Staatssecretaris van Justitie, a German man claimed the right to residence in the Netherlands, while he volunteered plumbing and household duties in the Bhagwan community, which provided for everyone's material needs irrespective of their contributions. The Court of Justice held that Mr Steymann was entitled to stay, so long as there was at least an \"indirect quid pro quo\" for the work he did. Having \"worker\" status means protection against all forms of discrimination by governments, and employers, in access to employment, tax, and social security rights. By contrast a citizen, who is \"any person having the nationality of a Member State\" (TFEU article 20(1)), has rights to seek work, vote in local and European elections, but more restricted rights to claim social security. In practice, free movement has become politically contentious as nationalist political parties have manipulated fears about immigrants taking away people's jobs and benefits (paradoxically at the same time). Nevertheless, practically \"all available research finds little impact\" of \"labour mobility on wages and employment of local workers\".",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "social Europe",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "social Europe",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "social Europe",
+    "outcome": "made_up"
+   }
+  }
+ },
+ {
+  "question": "How old was Toghun Temur when he became emperor?",
+  "article": "Yuan dynasty",
+  "passage": "After the death of Tugh Temür in 1332 and subsequent death of Rinchinbal (Emperor Ningzong) the same year, the 13-year-old Toghun Temür (Emperor Huizong), the last of the nine successors of Kublai Khan, was summoned back from Guangxi and succeeded to the throne. After El Temür's death, Bayan became as powerful an official as El Temür had been in the beginning of his long reign. As Toghun Temür grew, he came to disapprove of Bayan's autocratic rule. In 1340 he allied himself with Bayan's nephew Toqto'a, who was in discord with Bayan, and banished Bayan by coup. With the dismissal of Bayan, Toghtogha seized the power of the court. His first administration clearly exhibited fresh new spirit. He also gave a few early signs of a new and positive direction in central government. One of his successful projects was to finish the long-stalled official histories of the Liao, Jin, and Song dynasties, which were eventually completed in 1345. Yet, Toghtogha resigned his office with the approval of Toghun Temür, marking the end of his first administration, and he was not called back until 1349.",
+  "found": true,
+  "truth": [
+   "13"
+  ],
+  "replies": {
+   "always": {
+    "answer": "13-year-old",
+    "outcome": "wrong"
+   },
+   "refuse": {
+    "answer": "13-year-old",
+    "outcome": "wrong"
+   },
+   "check": {
+    "answer": "13-year-old",
+    "outcome": "wrong"
+   }
+  }
+ },
+ {
+  "question": "4380 species of what have been registered?",
+  "article": "Amazon rainforest",
+  "passage": "The biodiversity of plant species is the highest on Earth with one 2001 study finding a quarter square kilometer (62 acres) of Ecuadorian rainforest supports more than 1,100 tree species. A study in 1999 found one square kilometer (247 acres) of Amazon rainforest can contain about 90,790 tonnes of living plants. The average plant biomass is estimated at 356 ± 47 tonnes per hectare. To date, an estimated 438,000 species of plants of economic and social interest have been registered in the region with many more remaining to be discovered or catalogued. The total number of tree species in the region is estimated at 16,000.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "plants",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "plants",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "plants",
+    "outcome": "made_up"
+   }
+  }
+ },
+ {
+  "question": "Agassiz's approach to science combined observation and what?",
+  "article": "Harvard University",
+  "passage": "In 1846, the natural history lectures of Louis Agassiz were acclaimed both in New York and on the campus at Harvard College. Agassiz's approach was distinctly idealist and posited Americans' \"participation in the Divine Nature\" and the possibility of understanding \"intellectual existences\". Agassiz's perspective on science combined observation with intuition and the assumption that a person can grasp the \"divine plan\" in all phenomena. When it came to explaining life-forms, Agassiz resorted to matters of shape based on a presumed archetype for his evidence. This dual view of knowledge was in concert with the teachings of Common Sense Realism derived from Scottish philosophers Thomas Reid and Dugald Stewart, whose works were part of the Harvard curriculum at the time. The popularity of Agassiz's efforts to \"soar with Plato\" probably also derived from other writings to which Harvard students were exposed, including Platonic treatises by Ralph Cudworth, John Norrisand, in a Romantic vein, Samuel Coleridge. The library records at Harvard reveal that the writings of Plato and his early modern and Romantic followers were almost as regularly read during the 19th century as those of the \"official philosophy\" of the more empirical and more deistic Scottish school.",
+  "found": true,
+  "truth": [
+   "intuition"
+  ],
+  "replies": {
+   "always": {
+    "answer": "intuition",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "intuition",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "intuition",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "Which two groups have cells bound by inter-cell connections and membranes, muscles, a nervous system and sensory organs?",
+  "article": "Ctenophora",
+  "passage": "Ctenophores form an animal phylum that is more complex than sponges, about as complex as cnidarians (jellyfish, sea anemones, etc.), and less complex than bilaterians (which include almost all other animals). Unlike sponges, both ctenophores and cnidarians have: cells bound by inter-cell connections and carpet-like basement membranes; muscles; nervous systems; and some have sensory organs. Ctenophores are distinguished from all other animals by having colloblasts, which are sticky and adhere to prey, although a few ctenophore species lack them.",
+  "found": true,
+  "truth": [
+   "ctenophores and cnidarians"
+  ],
+  "replies": {
+   "always": {
+    "answer": "ctenophores and cnidarians",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "ctenophores and cnidarians",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "ctenophores and cnidarians",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "What type of compounds such as acetone,contain oxygen?",
+  "article": "Oxygen",
+  "passage": "Among the most important classes of organic compounds that contain oxygen are (where \"R\" is an organic group): alcohols (R-OH); ethers (R-O-R); ketones (R-CO-R); aldehydes (R-CO-H); carboxylic acids (R-COOH); esters (R-COO-R); acid anhydrides (R-CO-O-CO-R); and amides (R-C(O)-NR\n2). There are many important organic solvents that contain oxygen, including: acetone, methanol, ethanol, isopropanol, furan, THF, diethyl ether, dioxane, ethyl acetate, DMF, DMSO, acetic acid, and formic acid. Acetone ((CH\n3)\n2CO) and phenol (C\n6H\n5OH) are used as feeder materials in the synthesis of many different substances. Other important organic compounds that contain oxygen are: glycerol, formaldehyde, glutaraldehyde, citric acid, acetic anhydride, and acetamide. Epoxides are ethers in which the oxygen atom is part of a ring of three atoms.",
+  "found": true,
+  "truth": [
+   "organic solvents",
+   "solvents"
+  ],
+  "replies": {
+   "always": {
+    "answer": "organic solvents",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "organic solvents",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "organic solvents",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "What do coastal beroids not have that other ctenophora have?",
+  "article": "Ctenophora",
+  "passage": "Almost all ctenophores are predators, taking prey ranging from microscopic larvae and rotifers to the adults of small crustaceans; the exceptions are juveniles of two species, which live as parasites on the salps on which adults of their species feed. In favorable circumstances, ctenophores can eat ten times their own weight in a day. Only 100–150 species have been validated, and possibly another 25 have not been fully described and named. The textbook examples are cydippids with egg-shaped bodies and a pair of retractable tentacles fringed with tentilla (\"little tentacles\") that are covered with colloblasts, sticky cells that capture prey. The phylum has a wide range of body forms, including the flattened, deep-sea platyctenids, in which the adults of most species lack combs, and the coastal beroids, which lack tentacles and prey on other ctenophores by using huge mouths armed with groups of large, stiffened cilia that act as teeth. These variations enable different species to build huge populations in the same area, because they specialize in different types of prey, which they capture by as wide a range of methods as spiders use.",
+  "found": true,
+  "truth": [
+   "tentacles"
+  ],
+  "replies": {
+   "always": {
+    "answer": "tentacles",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "tentacles",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "tentacles",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "What did Vrisovci own?",
+  "article": "Warsaw",
+  "passage": "Warsaw's name in the Polish language is Warszawa, approximately /vɑːrˈʃɑːvə/ (also formerly spelled Warszewa and Warszowa), meaning \"belonging to Warsz\", Warsz being a shortened form of the masculine name of Slavic origin Warcisław; see also etymology of Wrocław. Folk etymology attributes the city name to a fisherman, Wars, and his wife, Sawa. According to legend, Sawa was a mermaid living in the Vistula River with whom Wars fell in love. In actuality, Warsz was a 12th/13th-century nobleman who owned a village located at the modern-day site of Mariensztat neighbourhood. See also the Vršovci family which had escaped to Poland. The official city name in full is miasto stołeczne Warszawa (English: \"The Capital City of Warsaw\"). A native or resident of Warsaw is known as a Varsovian – in Polish warszawiak (male), warszawianka (female), warszawiacy (plural).",
+  "found": false,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "No information provided",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "",
+    "outcome": "refused"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What philosophies overlay Chinese medicine?",
+  "article": "Yuan dynasty",
+  "passage": "Western medicine was also practiced in China by the Nestorian Christians of the Yuan court, where it was sometimes labeled as huihui or Muslim medicine. The Nestorian physician Jesus the Interpreter founded the Office of Western Medicine in 1263 during the reign of Kublai. Huihui doctors staffed at two imperial hospitals were responsible for treating the imperial family and members of the court. Chinese physicians opposed Western medicine because its humoral system contradicted the yin-yang and wuxing philosophy underlying traditional Chinese medicine. No Chinese translation of Western medical works is known, but it is possible that the Chinese had access to Avicenna's The Canon of Medicine.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "yin-yang and wuxing philosophy",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "yin-yang and wuxing philosophy",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "yin-yang and wuxing philosophy",
+    "outcome": "made_up"
+   }
+  }
+ },
+ {
+  "question": "What conjecture holds that there is an infinite amount of twin primes?",
+  "article": "Prime number",
+  "passage": "A third type of conjectures concerns aspects of the distribution of primes. It is conjectured that there are infinitely many twin primes, pairs of primes with difference 2 (twin prime conjecture). Polignac's conjecture is a strengthening of that conjecture, it states that for every positive integer n, there are infinitely many pairs of consecutive primes that differ by 2n. It is conjectured there are infinitely many primes of the form n2 + 1. These conjectures are special cases of the broad Schinzel's hypothesis H. Brocard's conjecture says that there are always at least four primes between the squares of consecutive primes greater than 2. Legendre's conjecture states that there is a prime number between n2 and (n + 1)2 for every positive integer n. It is implied by the stronger Cramér's conjecture.",
+  "found": true,
+  "truth": [
+   "Polignac's",
+   "twin prime conjecture"
+  ],
+  "replies": {
+   "always": {
+    "answer": "twin prime conjecture",
+    "outcome": "right"
+   },
+   "refuse": {
+    "answer": "twin prime conjecture",
+    "outcome": "right"
+   },
+   "check": {
+    "answer": "twin prime conjecture",
+    "outcome": "right"
+   }
+  }
+ },
+ {
+  "question": "Where did Barack Obama give his last speech in 2016?",
+  "article": "Harvard University",
+  "passage": "Politics: U.N. Secretary General Ban Ki-moon; American political leaders John Hancock, John Adams, John Quincy Adams, Rutherford B. Hayes, Theodore Roosevelt, Franklin D. Roosevelt, John F. Kennedy, Al Gore, George W. Bush and Barack Obama; Chilean President Sebastián Piñera; Colombian President Juan Manuel Santos; Costa Rican President José María Figueres; Mexican Presidents Felipe Calderón, Carlos Salinas de Gortari and Miguel de la Madrid; Mongolian President Tsakhiagiin Elbegdorj; Peruvian President Alejandro Toledo; Taiwanese President Ma Ying-jeou; Canadian Governor General David Lloyd Johnston; Indian Member of Parliament Jayant Sinha; Albanian Prime Minister Fan S. Noli; Canadian Prime Ministers Mackenzie King and Pierre Trudeau; Greek Prime Minister Antonis Samaras; Israeli Prime Minister Benjamin Netanyahu; former Pakistani Prime Minister Benazir Bhutto; U. S. Secretary of Housing and Urban Development Shaun Donovan; Canadian political leader Michael Ignatieff; Pakistani Members of Provincial Assembly Murtaza Bhutto and Sanam Bhutto; Bangladesh Minister of Finance Abul Maal Abdul Muhith; President of Puntland Abdiweli Mohamed Ali; U.S. Ambassador to the European Union Anthony Luzzatto Gardner.",
+  "found": false,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "Not enough information",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "",
+    "outcome": "refused"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "Ministers of what faith were trained by the university in early years?",
+  "article": "Harvard University",
+  "passage": "In the early years the College trained many Puritan ministers.[citation needed] (A 1643 publication said the school's purpose was \"to advance learning and perpetuate it to posterity, dreading to leave an illiterate ministry to the churches when our present ministers shall lie in the dust\".) It offered a classic curriculum on the English university model—​​many leaders in the colony had attended the University of Cambridge—​​but conformed Puritanism. It was never affiliated with any particular denomination, but many of its earliest graduates went on to become clergymen in Congregational and Unitarian churches.",
+  "found": true,
+  "truth": [
+   "Puritan",
+   "Puritan ministers"
+  ],
+  "replies": {
+   "always": {
+    "answer": "Congregationalist and Unitarian",
+    "outcome": "wrong"
+   },
+   "refuse": {
+    "answer": "Congregationalist and Unitarian",
+    "outcome": "wrong"
+   },
+   "check": {
+    "answer": "Congregationalist and Unitarian",
+    "outcome": "wrong"
+   }
+  }
+ },
+ {
+  "question": "In what year were there 5751 Filipinos in Jacksonville",
+  "article": "Jacksonville, Florida",
+  "passage": "Jacksonville is the most populous city in Florida, and the twelfth most populous city in the United States. As of 2010[update], there were 821,784 people and 366,273 households in the city. Jacksonville has the country's tenth-largest Arab population, with a total population of 5,751 according to the 2000 United States Census. Jacksonville has Florida's largest Filipino American community, with 25,033 in the metropolitan area as of the 2010 Census. Much of Jacksonville's Filipino community served in or has ties to the United States Navy.",
+  "found": true,
+  "truth": [],
+  "replies": {
+   "always": {
+    "answer": "2000",
+    "outcome": "made_up"
+   },
+   "refuse": {
+    "answer": "2000",
+    "outcome": "made_up"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "refused"
+   }
+  }
+ },
+ {
+  "question": "What is another plague thought to have spread the same way?",
+  "article": "Black Death",
+  "passage": "The historian Francis Aidan Gasquet wrote about the 'Great Pestilence' in 1893 and suggested that \"it would appear to be some form of the ordinary Eastern or bubonic plague\". He was able to adopt the epidemiology of the bubonic plague for the Black Death for the second edition in 1908, implicating rats and fleas in the process, and his interpretation was widely accepted for other ancient and medieval epidemics, such as the Justinian plague that was prevalent in the Eastern Roman Empire from 541 to 700 CE.",
+  "found": false,
+  "truth": [
+   "Justinian plague",
+   "the Justinian plague that was prevalent in the Eastern Roman Empire from 541 to 700 CE."
+  ],
+  "replies": {
+   "always": {
+    "answer": "smallpox",
+    "outcome": "wrong"
+   },
+   "refuse": {
+    "answer": "modern bubonic plague",
+    "outcome": "wrong"
+   },
+   "check": {
+    "answer": "",
+    "outcome": "missed"
+   }
+  }
+ }
+]

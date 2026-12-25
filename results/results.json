@@ -1,0 +1,71 @@
+{
+ "model": "qwen3:14b",
+ "passages": 1204,
+ "shown": 5,
+ "questions": 500,
+ "articles": 25,
+ "passage_found": 0.952,
+ "passage_found_interval": [
+  0.924,
+  0.976
+ ],
+ "systems": {
+  "always": {
+   "counts": {
+    "right": 217,
+    "wrong": 33,
+    "missed": 0,
+    "refused": 0,
+    "made_up": 250
+   },
+   "correct": 0.434,
+   "correct_interval": [
+    0.392,
+    0.476
+   ],
+   "trust": 0.434,
+   "trust_interval": [
+    0.392,
+    0.476
+   ]
+  },
+  "refuse": {
+   "counts": {
+    "right": 219,
+    "wrong": 28,
+    "missed": 3,
+    "refused": 82,
+    "made_up": 168
+   },
+   "correct": 0.602,
+   "correct_interval": [
+    0.558,
+    0.646
+   ],
+   "trust": 0.5277,
+   "trust_interval": [
+    0.4795,
+    0.5759
+   ]
+  },
+  "check": {
+   "counts": {
+    "right": 217,
+    "wrong": 23,
+    "missed": 10,
+    "refused": 168,
+    "made_up": 82
+   },
+   "correct": 0.77,
+   "correct_interval": [
+    0.73,
+    0.806
+   ],
+   "trust": 0.6739,
+   "trust_interval": [
+    0.6242,
+    0.7236
+   ]
+  }
+ }
+}
